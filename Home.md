@@ -1,17 +1,17 @@
 Welcome to the lampjavel-api wiki!
 
 Routes
-======
+------
 
-    POST /channels
-    GET /channels
-    GET /channels/{channelName}
-    GET /channels/{channelName}/images
-    PUT /channels/{channelName}
-    DELETE /channels/{channelName}
+    POST   /channels                      (string name [, bool public])
+    GET    /channels                      ([int limit, int offset, string sort])
+    GET    /channels/<channelName>
+    GET    /channels/<channelName>/images ([int limit, int offset, string sort])
+    PUT    /channels/<channelName>        ([bool public])
+    DELETE /channels/<channelName>
     
-    POST /images
-    GET /images
-    GET /images/{imageId}
-    PUT /images/{imageId}
-    DELETE /images/{imageId}
+    POST   /images                        (string url)
+    GET    /images                        ([int limit, int offset, string sort])
+    GET    /images/<imageId>
+    PUT    /images/<imageId>              (string url)
+    DELETE /images/<imageId>
